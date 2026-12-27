@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="title desc">
+<title id="title">AinhoaOS — perfil de GitHub</title><desc id="desc">Escritorio con una ventana de bienvenida y accesos a proyectos, tecnologías y actividad. Ainhoa, estudiante de Ingeniería Informática.</desc>
+<defs>
+<linearGradient id="wall" x2="1" y2="1"><stop stop-color="#1d2336"/><stop offset=".52" stop-color="#34334e"/><stop offset="1" stop-color="#81556f"/></linearGradient>
+<linearGradient id="ridge" x2=".8" y2="1"><stop stop-color="#a67791"/><stop offset="1" stop-color="#3d3856"/></linearGradient>
+<linearGradient id="tile" x2="0" y2="1"><stop stop-color="#3b3b52"/><stop offset="1" stop-color="#2b2c40"/></linearGradient>
+<pattern id="grain" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#fff" opacity=".055"/></pattern>
+<clipPath id="round"><rect width="1000" height="590" rx="17"/></clipPath>
+<g id="folder" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"><path d="M3 9V6a3 3 0 0 1 3-3h10l4 4h15a3 3 0 0 1 3 3v23a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3Z"/><path d="M3 13h35"/></g>
+<g id="terminal" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="37" height="32" rx="5"/><path d="m9 13 7 7-7 7m13 0h9"/></g>
+<g id="note" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h17l8 8v26H9zM26 2v9h8M15 17h13M15 23h13M15 29h9"/></g>
+<g id="chart" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="35" height="35" rx="6"/><path d="M10 28l7-9 6 5 8-12M10 32h22"/></g>
+<g id="star" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"><path d="m20 3 5 12 13 1-10 9 3 13-11-7-11 7 3-13-10-9 13-1Z"/></g>
+</defs>
+<g clip-path="url(#round)" font-family="Arial, DejaVu Sans, sans-serif">
+<rect width="1000" height="590" fill="url(#wall)"/>
+<path d="M0 465 198 308 350 403 540 235 729 363 1000 140V590H0Z" fill="#64516f" opacity=".52"/><path d="M0 510 270 390 443 454 660 296 1000 430V590H0Z" fill="url(#ridge)" opacity=".65"/><path d="M0 545 209 487 380 520 588 410 780 495 1000 375V590H0Z" fill="#2b2c46" opacity=".65"/><rect width="1000" height="590" fill="url(#grain)"/>
+<rect width="1000" height="43" fill="#181b2b"/><path d="M0 43H1000" stroke="#ffffff" stroke-opacity=".14"/>
+<path d="m23 21 9-9 9 9-9 9Z" fill="none" stroke="#e8b4cf" stroke-width="2"/><path d="m28 21 4-4 4 4-4 4Z" fill="#e8b4cf"/>
+<text x="51" y="26" font-size="15" font-weight="bold" fill="#f5ebf5">AinhoaOS</text><text x="147" y="26" font-size="12" fill="#a8a6bb">/ espacio personal</text><circle cx="865" cy="21" r="4" fill="#b7d2b9"/><text x="876" y="26" font-size="12" fill="#e0d9e8">GitHub Edition</text>
+<g text-anchor="middle" font-size="12" fill="#f4eaf3">
+<g transform="translate(34 66)"><rect width="80" height="84" rx="8" fill="#ffffff" fill-opacity=".07" stroke="#fff" stroke-opacity=".12"/><g transform="translate(20 9)" color="#e4c4a4"><use href="#folder" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#folder"/></g><text x="40" y="65">Proyectos</text></g>
+<g transform="translate(34 156)"><g transform="translate(20 9)" color="#c4c0ee"><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#terminal"/></g><text x="40" y="65">Tecnologías</text></g>
+<g transform="translate(34 246)"><g transform="translate(20 9)" color="#e5b3cd"><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#note"/></g><text x="40" y="65">Sobre mí</text></g>
+<g transform="translate(34 336)"><g transform="translate(20 9)" color="#b9d1c6"><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#chart"/></g><text x="40" y="65">Actividad</text></g>
+<g transform="translate(34 426)"><g transform="translate(20 9)" color="#e5c4a4"><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#star"/></g><text x="40" y="65">Extras</text></g>
+</g>
+<!-- Main window -->
+<rect x="151" y="82" width="801" height="414" rx="13" fill="#151622" opacity=".42"/>
+<rect x="143" y="73" width="801" height="414" rx="13" fill="#252638" stroke="#9b859f" stroke-width="1.1"/>
+<path d="M156 73h775a13 13 0 0 1 13 13v29H143V86a13 13 0 0 1 13-13Z" fill="#38374e"/><path d="M143 115H944" stroke="#77718c" stroke-opacity=".45"/>
+<g transform="translate(160 85) scale(.48)" color="#e5b3cd"><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#note"/></g><text x="186" y="99" font-size="13" fill="#f0e9f4">bienvenida.md</text>
+<g fill="none" stroke="#bdb3c7" stroke-width="1.4" stroke-linecap="round"><path d="M860 95h12"/><rect x="890" y="89" width="11" height="11" rx="1"/><path d="m922 89 11 11m0-11-11 11"/></g>
+<text x="176" y="153" font-size="11" fill="#d9aeca" font-family="monospace" letter-spacing="1.6">01 / HOLA, MUNDO</text>
+<text x="173" y="204" font-size="48" font-weight="bold" letter-spacing="-1.6" fill="#f8eff7">Soy Ainhoa.</text>
+<text x="177" y="239" font-size="19" fill="#e2d6e5">Estudiante de Ingeniería Informática.</text>
+<text x="177" y="266" font-size="15" fill="#bdb9cf">Aprendiendo, creando y convirtiendo ideas en proyectos.</text>
+<g transform="translate(177 286)" font-family="monospace" font-size="11"><rect width="90" height="25" rx="4" fill="#494055"/><text x="12" y="17" fill="#ebc3d9">desarrollo</text><rect x="98" width="99" height="25" rx="4" fill="#494055"/><text x="110" y="17" fill="#ebc3d9">tecnología</text><rect x="205" width="47" height="25" rx="4" fill="#494055"/><text x="217" y="17" fill="#ebc3d9">IA</text></g>
+<!-- terminal detail -->
+<g transform="translate(687 140)"><rect width="221" height="174" rx="8" fill="#1c1e2d" stroke="#55536d"/><text x="14" y="22" fill="#a5a2bd" font-size="10" font-family="monospace">TERMINAL / SESSION 01</text><path d="M0 33h221" stroke="#45465c"/><g font-family="monospace" font-size="12"><text x="15" y="57" fill="#c6d6bd">$ whoami</text><text x="15" y="76" fill="#eee5f2">ainhoa</text><text x="15" y="105" fill="#c6d6bd">$ cat status.txt</text><text x="15" y="124" fill="#eee5f2">always learning...</text><text x="15" y="152" fill="#c6d6bd">$</text><rect x="28" y="142" width="7" height="12" fill="#c6d6bd"/></g></g>
+<path d="M177 332H908" stroke="#ffffff" stroke-opacity=".12"/>
+<text x="177" y="355" fill="#aaa7bf" font-size="10" font-family="monospace" letter-spacing="1.4">EXPLORAR / DIRECTORIOS</text>
+<g transform="translate(177 371)"><rect width="235" height="78" rx="7" fill="url(#tile)" stroke="#56536d"/><g transform="translate(13 17) scale(.8)" color="#e4c4a4"><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#folder"/></g><text x="58" y="30" font-size="15" font-weight="bold" fill="#f4ebf3">Mis proyectos</text><text x="58" y="51" font-size="12" fill="#bab6cb">Repositorios e ideas</text><text x="215" y="30" fill="#a6a0b9" font-size="14">›</text></g>
+<g transform="translate(425 371)"><rect width="235" height="78" rx="7" fill="url(#tile)" stroke="#56536d"/><g transform="translate(13 17) scale(.8)" color="#c4c0ee"><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#terminal"/></g><text x="58" y="30" font-size="15" font-weight="bold" fill="#f4ebf3">Herramientas</text><text x="58" y="51" font-size="12" fill="#bab6cb">Mi caja de herramientas</text><text x="215" y="30" fill="#a6a0b9" font-size="14">›</text></g>
+<g transform="translate(673 371)"><rect width="235" height="78" rx="7" fill="url(#tile)" stroke="#56536d"/><g transform="translate(13 17) scale(.8)" color="#b9d1c6"><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#chart"/></g><text x="58" y="30" font-size="15" font-weight="bold" fill="#f4ebf3">Actividad</text><text x="58" y="51" font-size="12" fill="#bab6cb">Contribuciones en GitHub</text><text x="215" y="30" fill="#a6a0b9" font-size="14">›</text></g>
+<text x="938" y="527" text-anchor="end" font-size="10" fill="#f6e5f0" opacity=".75" letter-spacing="2">AINHOA / WORKSPACE</text>
+<rect y="544" width="1000" height="46" fill="#1b1c2c"/><path d="M0 544H1000" stroke="#b8a0bf" stroke-opacity=".4"/>
+<rect x="15" y="552" width="91" height="30" rx="5" fill="#39364b"/><path d="m26 567 7-7 7 7-7 7Z" stroke="#e8b4cf" fill="none" stroke-width="1.6"/><text x="48" y="571" fill="#eee5f0" font-size="12">Inicio</text>
+<rect x="115" y="552" width="153" height="30" rx="5" fill="#35354a"/><rect x="115" y="580" width="153" height="2" rx="1" fill="#d4a9ca"/><text x="130" y="571" font-size="12" fill="#eee5f0">bienvenida.md</text>
+<text x="980" y="571" text-anchor="end" fill="#c9c4d6" font-size="11">● Sistema listo  /  v1.0</text>
+</g></svg>
